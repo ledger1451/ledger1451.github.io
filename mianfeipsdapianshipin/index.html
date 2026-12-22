@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费ps大片视频_手机修图调色教程_零成本后期技巧</title>
+<meta name="description" content="免费ps大片视频精选合集，涵盖人像磨皮、电影调色、氛围光效与一键换天等后期实操，零成本教程助你快速做出大片质感。">
+<meta name="keywords" content="免费ps大片视频,PS视频教程,修图调色,后期教程,免费后期素材">
+<meta name="author" content="免费ps大片视频">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="免费ps大片视频_手机修图调色教程_零成本后期技巧">
+<meta property="og:description" content="精选免费PS大片视频，从调色到氛围光效，带你零成本做出电影级大片质感。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费ps大片视频",
+  "url": "https://example.com/",
+  "description": "免费PS大片视频教程合集，覆盖人像修图、色彩管理与氛围塑造的完整后期流程。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "免费ps大片视频",
+    "logo": "https://images.unsplash.com/photo-1520975682031-a1e0ac5d1b1a?auto=format&fit=crop&w=200&q=80"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"免费ps大片视频适合零基础吗？","acceptedAnswer":{"@type":"Answer","text":"适合。教程按由浅入深排列，从工具栏认识、图层逻辑开始，再到调色与光效合成，零基础也能逐步掌握完整流程。"}},
+    {"@type":"Question","name":"没有正版软件可以做后期吗？","acceptedAnswer":{"@type":"Answer","text":"可以。页面内教程兼顾主流桌面软件与免费替代方案，关键步骤讲解以图层、蒙版、曲线等通用概念展开，换用其他工具同样适用。"}},
+    {"@type":"Question","name":"手机能做出大片质感吗？","acceptedAnswer":{"@type":"Answer","text":"能。人像柔化、天空替换和氛围光晕在手机上即可完成，配合统一的色彩预设，小屏修图也能得到稳定的大片观感。"}}
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#17202b;
+  --ink-soft:#46566a;
+  --line:#dce4ec;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --brand:#2f5bff;
+  --brand-dk:#1c3fd0;
+  --accent:#ff8a3d;
+  --mint:#0fb3a1;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(23,32,43,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin:0 auto}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.06rem;letter-spacing:.4px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none;
+  color:#fff;font-size:.78rem;font-weight:800;
+  background:linear-gradient(135deg,var(--brand),var(--mint));
+}
+nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav a{padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);transition:.22s}
+nav a:hover,nav a:focus-visible{background:#eaf0ff;color:var(--brand-dk)}
+nav a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.search{display:flex;align-items:center;gap:.3rem;background:#eef3fb;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem}
+.search input{
+  border:0;background:transparent;outline:none;width:9.5rem;font-size:.9rem;color:var(--ink);padding:.28rem 0;
+}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.34rem .85rem;font-size:.85rem;font-weight:600;
+  transition:.2s;
+}
+.search button:hover{background:var(--brand-dk)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .6rem;color:var(--ink)}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:3px 0;border-radius:2px}
+/* hero */
+.hero{
+  position:relative;color:#fff;padding:5.2rem 0 4.4rem;
+  background:
+    linear-gradient(115deg,rgba(20,32,64,.92),rgba(28,86,120,.72)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);padding:.3rem .8rem;border-radius:999px;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.24;margin:.9rem 0 0.8rem;font-weight:800}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.12rem);color:rgba(255,255,255,.9);max-width:34rem;margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.3rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#1b1206}
+.btn-primary:hover{background:#ff7a24;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.26)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.4rem;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.78)}
+.hero-art{
+  border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.28);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+/* sections */
+section{padding:4.2rem 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .7rem;font-weight:800;line-height:1.3}
+.sec-head p{color:var(--ink-soft);margin:0}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-dk);background:#e7eeff;padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;color:var(--ink-soft);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dk)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(23,32,43,.15)}
+.card-media{position:relative;overflow:hidden;background:#e8eef7}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .45s}
+.card:hover .card-media img{transform:scale(1.07)}
+.duration{
+  position:absolute;right:.6rem;bottom:.6rem;background:rgba(15,22,34,.82);color:#fff;font-size:.75rem;
+  padding:.1rem .5rem;border-radius:6px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.45}
+.card-body p{font-size:.87rem;color:var(--ink-soft);margin:0}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.pill{font-size:.74rem;font-weight:700;color:var(--mint);background:#e4f8f4;padding:.16rem .6rem;border-radius:999px}
+.actions{display:flex;gap:.45rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .6rem;font-size:.8rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dk)}
+.icon-btn.liked{background:#fff1e8;border-color:var(--accent);color:#c2551a;font-weight:700}
+.icon-btn.saved{background:#eef2ff;border-color:var(--brand);color:var(--brand-dk);font-weight:700}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdff}
+/* checklist grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s;
+}
+.feature:hover{transform:translateY(-4px)}
+.feature .num{
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--brand);margin-bottom:.9rem;
+  font-size:.95rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.split h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .9rem}
+.split p{color:var(--ink-soft);margin:0 0 .9rem;font-size:.95rem}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.2rem}
+.kv div{background:#eef3fb;border-radius:11px;padding:.8rem 1rem}
+.kv strong{display:block;font-size:1.1rem;color:var(--brand-dk)}
+.kv span{font-size:.8rem;color:var(--ink-soft)}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-left:2.6rem;margin-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.42rem;width:18px;height:18px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.timeline time{font-size:.78rem;font-weight:700;color:var(--accent)}
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+details.item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;box-shadow:0 4px 14px rgba(23,32,43,.05)}
+details.item[open]{border-color:var(--brand)}
+details.item summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details.item summary::-webkit-details-marker{display:none}
+details.item summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:800}
+details.item[open] summary::after{content:"–"}
+details.item p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.92rem}
+/* newsletter */
+.cta-band{
+  background:linear-gradient(120deg,#1a2a4d,#12415a);color:#fff;border-radius:20px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.3vw,1.8rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.85);font-size:.94rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1;min-width:12rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;
+  border-radius:11px;padding:.75rem 1rem;font-size:.92rem;outline:none;
+}
+.form-row input::placeholder{color:rgba(255,255,255,.6)}
+.form-row input:focus{border-color:var(--accent);background:rgba(255,255,255,.18)}
+.form-msg{font-size:.82rem;margin-top:.6rem;min-height:1.2em;color:#ffd6a8}
+/* footer */
+footer{background:#101826;color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:.98rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+footer a:hover{color:#9fc0ff}
+footer p{font-size:.88rem;margin:.5rem 0}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+/* top button */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 8px 22px rgba(47,91,255,.4);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dk)}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#17202b;color:#fff;
+  padding:.7rem 1.3rem;border-radius:11px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(12,18,28,.62);display:grid;place-items:center;padding:1.2rem;z-index:100;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  transform:translateY(14px);transition:.25s;
+}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-box p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem}
+.modal-box .close{
+  border:0;background:var(--brand);color:#fff;border-radius:10px;padding:.55rem 1.2rem;font-weight:700;font-size:.9rem;
+}
+.modal-box input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;outline:none;margin-bottom:.9rem}
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav{
+    position:absolute;left:0;right:0;top:68px;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 12px 24px rgba(23,32,43,.1);
+  }
+  nav.open{max-height:320px}
+  nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem}
+  nav a{display:block;padding:.6rem .7rem}
+  .search input{width:6.2rem}
+  .hero{padding:3.4rem 0 3rem}
+  .hero-stats{gap:1.1rem}
+  .grid-3{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;padding:2rem 1.4rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:3rem 0}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .search input{width:4.6rem;font-size:.84rem}
+  .hero-cta .btn{flex:1;justify-content:center}
+  .kv{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="免费ps大片视频 首页">
+      <span class="logo-mark">PS</span>
+      <span>免费ps大片视频</span>
+    </a>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#courses" class="active">教程合集</a></li>
+        <li><a href="#skills">核心技法</a></li>
+        <li><a href="#flow">后期流程</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search" role="search" onsubmit="return doSearch(event)">
+        <label for="q" style="position:absolute;left:-9999px">搜索教程</label>
+        <input id="q" type="search" placeholder="搜索教程关键词" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 年更新 · 全线免费</span>
+        <h1>免费ps大片视频，把普通照片修成电影质感</h1>
+        <p class="lead">这里汇集了可直接上手的免费ps大片视频，从图层逻辑、曲线调色到氛围光效合成，每一步都讲清思路与参数，零成本练出大片级视觉表现力。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#courses">浏览教程合集</a>
+          <a class="btn btn-ghost" href="#flow">查看后期流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128<span style="font-size:.9rem">+</span></strong><span>免费视频课时</span></div>
+          <div><strong>36</strong><span>可复用调色预设</span></div>
+          <div><strong>4.9</strong><span>学员平均评分</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80" alt="免费ps大片视频演示的电影质感山峦调色成品图" loading="eager" width="1000" height="750">
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">教程合集</span>
+        <h2>精选免费ps大片视频课程</h2>
+        <p>按主题筛选，快速找到与自己照片类型匹配的教程。视频均按“思路—步骤—参数—复盘”四段式讲解，看完即可在同类型素材上复现。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="课程分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" data-filter="人像" aria-pressed="false">人像精修</button>
+        <button class="chip" data-filter="调色" aria-pressed="false">调色风格</button>
+        <button class="chip" data-filter="光效" aria-pressed="false">氛围光效</button>
+        <button class="chip" data-filter="合成" aria-pressed="false">合成换天</button>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-cat="人像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="人像皮肤柔化与立体光影处理的免费ps大片视频演示图" loading="lazy" width="800" height="500">
+            <span class="duration">18:24</span>
+          </div>
+          <div class="card-body">
+            <h3>人像磨皮不损失质感：分区柔化三步法</h3>
+            <p>用低频高频思路替代一键磨皮，保留毛孔与发丝细节，重点处理眼下与鼻翼的明暗过渡。</p>
+            <div class="card-meta">
+              <span class="pill">人像</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="248">👍 <span>248</span></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="调色">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="青橙电影调色对比效果的免费ps大片视频示例" loading="lazy" width="800" height="500">
+            <span class="duration">22:07</span>
+          </div>
+          <div class="card-body">
+            <h3>青橙电影色：曲线与色彩平衡的配合逻辑</h3>
+            <p>拆解冷暖分离为何让画面高级，给出阴影加蓝、高光偏暖的具体数值区间与肤色保护方法。</p>
+            <div class="card-meta">
+              <span class="pill">调色</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="312">👍 <span>312</span></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="光效">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=80" alt="逆光氛围光晕与漏光叠加的免费ps大片视频效果" loading="lazy" width="800" height="500">
+            <span class="duration">15:46</span>
+          </div>
+          <div class="card-body">
+            <h3>逆光氛围光晕：让画面自己发光</h3>
+            <p>通过径向渐变与滤色叠加制造自然光晕，控制光斑位置与密度，避免过曝成一片白。</p>
+            <div class="card-meta">
+              <span class="pill">光效</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="176">👍 <span>176</span></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="合成">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?auto=format&fit=crop&w=800&q=80" alt="天空替换与地面反射匹配的免费ps大片视频合成演示" loading="lazy" width="800" height="500">
+            <span class="duration">26:33</span>
+          </div>
+          <div class="card-body">
+            <h3>换天不假：前景边缘与光线方向的对位</h3>
+            <p>先定光源方向再挑天空素材，用蒙版羽化处理树枝与发丝边缘，最后统一整体色温。</p>
+            <div class="card-meta">
+              <span class="pill">合成</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="203">👍 <span>203</span></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="调色">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="森林绿色调统一与空气感营造的免费ps大片视频截图" loading="lazy" width="800" height="500">
+            <span class="duration">19:12</span>
+          </div>
+          <div class="card-body">
+            <h3>森系空气感：把杂乱绿色收成统一色系</h3>
+            <p>用可选颜色把黄绿往青绿推，再用渐变映射压低暗部，让树林层次分明而不是糊成一团。</p>
+            <div class="card-meta">
+              <span class="pill">调色</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="149">👍 <span>149</span></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="夜景人像补光与肤色调校的免费ps大片视频案例" loading="lazy" width="800" height="500">
+            <span class="duration">21:05</span>
+          </div>
+          <div class="card-body">
+            <h3>夜景人像：给暗部补一层可信的环境光</h3>
+            <p>模拟街灯与车流的冷暖光源，分层叠加后再统一颗粒，夜景肤色不发灰、不发绿。</p>
+            <div class="card-meta">
+              <span class="pill">人像</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="221">👍 <span>221</span></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配到相关教程，试试「人像」「调色」「光效」「合成」等关键词。</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="alt" id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">核心技法</span>
+        <h2>刻意练习的三个基本功</h2>
+        <p>免费ps大片视频的价值不在于记住参数，而在于建立稳定的判断标准。以下三项是所有收尾操作之前必须先想清楚的问题。</p>
+      </div>
+      <div class="grid-3">
+        <div class="feature">
+          <div class="num">01</div>
+          <h3>先看光，再动色</h3>
+          <p>照片出现“脏、闷、灰”时，多半是光影关系没理顺。先判断主光方向、明暗分区和反差是否够用，把亮度与对比调整到位，再去谈色调倾向。带光线的后期才显得可信，否则再好看的配色也只是浮在表面的滤镜。</p>
+        </div>
+        <div class="feature">
+          <div class="num">02</div>
+          <h3>用局部代替全局</h3>
+          <p>大面积拖滑块容易让画面失去重点。学会用蒙版只作用在需要的区域：脸部提亮、天空压暗、背景降饱和，局部一改，视线立刻聚焦到主体。免费ps大片视频中反复出现的“分区处理”，本质就是把注意力引导权握在自己手里。</p>
+        </div>
+        <div class="feature">
+          <div class="num">03</div>
+          <h3>克制是最难的技术</h3>
+          <p>锐化过度会出白边，饱和拉太高会让肤色泛红，光效堆太多反而像套模板。每次调整后把前后对比拉出来看三秒，问自己一句：这个变化是加分还是噪音。能停手，才是大片和劣质后期的分界线。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flow split -->
+  <section id="flow">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=900&q=80" alt="后期调色工作台与色彩参考卡的免费ps大片视频教学场景" loading="lazy" width="900" height="720">
+      <div>
+        <span class="tag">后期流程</span>
+        <h2>一套能反复复用的六步流程</h2>
+        <p>把流程固定下来，效率会立刻提升。它让你不必每次从零开始纠结，而是按顺序排查问题，把精力留给真正影响观感的环节。</p>
+        <p>第一步校正构图与水平；第二步统一基础曝光与白平衡；第三步清理干扰物与瑕疵；第四步入调色，先分冷暖再做统一；第五步加氛围光效与颗粒；第六步输出前做细节锐化与色彩空间转换。</p>
+        <div class="kv">
+          <div><strong>6 步</strong><span>固定后期顺序</span></div>
+          <div><strong>3 层</strong><span>建议保留的可编辑结构</span></div>
+          <div><strong>2 分钟</strong><span>预设微调的平均耗时</span></div>
+          <div><strong>100%</strong><span>可保存为个人预设复用</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News timeline -->
+  <section class="alt" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">更新动态</span>
+        <h2>近期内容更新与创作解析</h2>
+        <p>持续跟进的免费ps大片视频内容记录，包含新上线课程、素材更新与实操点评，帮助你安排学习节奏。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>新增“低饱和城市夜景”调色专题</h3>
+          <p>围绕城市路灯与玻璃幕墙反射，讲解如何压住高光溢出并保留霓虹色彩，附带可导入的曲线预设。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>手机端修图案例集上线</h3>
+          <p>以通勤、咖啡馆、海边三类场景为例，验证分区域柔化与光晕叠加在小屏设备上的可行性。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026 年 11 月 5 日</time>
+          <h3>换天素材包更新至第九版</h3>
+          <p>新增晨雾、暴雨过后与黄昏积云三组天空，均带真实的光线方向记录，便于与前景光线匹配。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+          <h3>学员实操作业点评合集</h3>
+          <p>选出十二张典型作业，逐张指出光影与肤色的偏差来源，整理成对照解析，适合对照自查。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2>关于免费ps大片视频的疑问</h2>
+        <p>以下问题来自学习过程中的高频提问，若仍未解决，可在页面底部查看反馈入口旁的说明。</p>
+      </div>
+      <div class="faq">
+        <details class="item" open>
+          <summary>完全零基础，能跟着免费ps大片视频学会吗？</summary>
+          <p>可以。课程按“界面认知—图层逻辑—基础调整—风格调色—光效合成”的顺序递进，每个环节都先讲判断依据再演示操作，不需要背诵参数，也不要求先有的审美积累。</p>
+        </details>
+        <details class="item">
+          <summary>没有付费软件，有哪些替代方案？</summary>
+          <p>教程强调通用概念而非某一个按钮的位置，图层、蒙版、曲线、色彩平衡这些原理在同类型工具里基本一致。桌面端与移动端都有可行的免费方案，跟着流程走同样能得到接近的结果。</p>
+        </details>
+        <details class="item">
+          <summary>手机修图会不会影响最终画质？</summary>
+          <p>影响有限，关键在于素材分辨率与压缩策略。建议保留原图不要社交软件反复转发，磨皮与光效尽量在本地完成，导出时选择高质量格式，最后再做一次轻度锐化即可。</p>
+        </details>
+        <details class="item">
+          <summary>调色方案能用在所有照片上吗？</summary>
+          <p>预设只是起点。同一套色调在不同光线下效果差异很大，正确做法是先看照片原有的光线条件，再判断该方案的明暗关系是否被破坏，然后微调曝光与色温，让整体看起来像同一场景拍摄。</p>
+        </details>
+        <details class="item">
+          <summary>如何判断自己的后期是否过度？</summary>
+          <p>三个自检：肤色是否自然不发灰不发红；暗部是否还保留细节而不是死黑；边缘是否出现锐化白边。只要其中一项不达标，就说明该往回退一点。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅更新，第一时间获取新教程</h2>
+          <p>每周推送一期免费ps大片视频精选，包含可下载的预设与素材链接。我们只发送内容更新，随时可以取消。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" onsubmit="return subscribe(event)">
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="填写常用邮箱，接收教程更新" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <div class="form-msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>免费ps大片视频</h4>
+        <p>以免费ps大片视频为核心的个人后期学习站点，专注人像精修、调色风格与氛围光效的实操教学，帮助普通照片获得稳定的大片质感。</p>
+        <p>内容更新于 2026 年 12 月。</p>
+      </div>
+      <div>
+        <h4>教程导航</h4>
+        <ul>
+          <li><a href="#courses">教程合集</a></li>
+          <li><a href="#skills">核心技法</a></li>
+          <li><a href="#flow">后期流程</a></li>
+          <li><a href="#news">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门方向</h4>
+        <ul>
+          <li><a href="#courses">人像精修教程</a></li>
+          <li><a href="#courses">电影感调色</a></li>
+          <li><a href="#courses">逆光光效</a></li>
+          <li><a href="#courses">天空替换</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与互动</h4>
+        <ul>
+          <li><button class="icon-btn" id="copyLink" type="button" style="border:0;background:transparent;padding:0;color:inherit">复制本页链接</button></li>
+          <li><button class="icon-btn" id="openSubmit" type="button" style="border:0;background:transparent;padding:0;color:inherit">投稿我的作品</button></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 免费ps大片视频 · 保留所有权利</span>
+      <span>本站教程与素材仅用于学习交流，请勿用于商业转售</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>把你的作品链接或练习心得发给我们，入选后会出现在学员作业点评合集中。</p>
+    <label for="submission" style="position:absolute;left:-9999px">作品链接</label>
+    <input id="submission" type="text" placeholder="在此填写作品链接或简介">
+    <button class="close" id="modalClose" type="button">我提交好了</button>
+  </div>
+</div>
+
+<script>
+/* 移动端导航折叠 */
+var burger = document.getElementById('burger');
+var nav = document.getElementById('mainNav');
+burger.addEventListener('click', function(){
+  var open = nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+nav.addEventListener('click', function(e){
+  if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+});
+
+/* 导航高亮 */
+var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+var secIds = navLinks.map(function(a){ return a.getAttribute('href').slice(1); });
+function highlight(){
+  var pos = window.scrollY + 120, cur = secIds[0];
+  secIds.forEach(function(id){
+    var el = document.getElementById(id);
+    if(el && el.offsetTop <= pos) cur = id;
+  });
+  navLinks.forEach(function(a){
+    a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+  });
+}
+window.addEventListener('scroll', highlight, {passive:true});
+highlight();
+
+/* 回到顶部 */
+var toTop = document.getElementById('toTop');
+window.addEventListener('scroll', function(){
+  toTop.classList.toggle('show', window.scrollY > 420);
+}, {passive:true});
+toTop.addEventListener('click', function(){
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+
+/* Toast */
+var toast = document.getElementById('toast');
+var toastTimer = null;
+function showToast(msg){
+  toast.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+}
+
+/* 复制链接 */
+document.getElementById('copyLink').addEventListener('click', function(){
+  var url = window.location.href;
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){
+      showToast('本页链接已复制到剪贴板');
+    }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+  } else {
+    showToast('当前浏览器不支持自动复制，请手动复制');
+  }
+});
+
+/* 课程筛选 */
+var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+var emptyTip = document.getElementById('emptyTip');
+function applyFilter(cat){
+  var shown = 0;
+  cards.forEach(function(c){
+    var ok = (cat === 'all') || c.dataset.cat === cat;
+    c.style.display = ok ? '' : 'none';
+    if(ok) shown++;
+  });
+  emptyTip.style.display = shown ? 'none' : 'block';
+}
+chips.forEach(function(chip){
+  chip.addEventListener('click', function(){
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    chip.setAttribute('aria-pressed','true');
+    applyFilter(chip.dataset.filter);
+  });
+});
+
+/* 搜索过滤 */
+function doSearch(e){
+  e.preventDefault();
+  var kw = document.getElementById('q').value.trim();
+  if(!kw){
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true':'false'); });
+    applyFilter('all');
+    showToast('已显示全部课程');
+    return false;
+  }
+  var shown = 0;
+  cards.forEach(function(c){
+    var text = c.textContent + ' ' + c.dataset.cat;
+    var ok = text.indexOf(kw) > -1;
+    c.style.display = ok ? '' : 'none';
+    if(ok) shown++;
+  });
+  chips.forEach(function(color){ color.setAttribute('aria-pressed','false'); });
+  emptyTip.style.display = shown ? 'none' : 'block';
+  showToast(shown ? '找到 ' + shown + ' 个相关教程' : '未找到相关教程，换个关键词试试');
+  document.getElementById('courses').scrollIntoView({behavior:'smooth'});
+  return false;
+}
+
+/* 点赞与收藏 */
+document.querySelectorAll('.like').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var span = btn.querySelector('span');
+    var n = parseInt(span.textContent, 10);
+    if(btn.classList.contains('liked')){
+      btn.classList.remove('liked');
+      span.textContent = String(n - 1);
+      showToast('已取消点赞');
+    } else {
+      btn.classList.add('liked');
+      span.textContent = String(n + 1);
+      showToast('点赞成功，感谢支持');
+    }
+  });
+});
+document.querySelectorAll('.save').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var on = btn.classList.toggle('saved');
+    btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    showToast(on ? '已加入收藏夹' : '已取消收藏');
+  });
+});
+
+/* 订阅表单 */
+function subscribe(e){
+  e.preventDefault();
+  var email = document.getElementById('email').value.trim();
+  var msg = document.getElementById('subMsg');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+    msg.textContent = '邮箱格式看起来不正确，请检查后再试。';
+    return false;
+  }
+  msg.textContent = '订阅成功，下一期免费ps大片视频更新会发送到你的邮箱。';
+  document.getElementById('email').value = '';
+  showToast('订阅成功');
+  return false;
+}
+
+/* 投稿弹窗 */
+var modal = document.getElementById('modal');
+document.getElementById('openSubmit').addEventListener('click', function(){
+  modal.classList.add('show');
+  document.getElementById('submission').focus();
+});
+document.getElementById('modalClose').addEventListener('click', function(){
+  modal.classList.remove('show');
+  showToast('投稿已收到，感谢你的分享');
+});
+modal.addEventListener('click', function(e){
+  if(e.target === modal) modal.classList.remove('show');
+});
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') modal.classList.remove('show');
+});
+</script>
+</body>
+</html>
